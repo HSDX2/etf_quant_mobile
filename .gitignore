@@ -1,0 +1,64 @@
+# ===== Flutter / Dart =====
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+app.*.symbols
+app.*.map.json
+
+# ===== Android =====
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/app/.cxx/
+/android/build/
+/android/local.properties
+local.properties
+key.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ===== IDE =====
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.swp
+.history
+
+# ===== 构建 / 终端输出日志 =====
+*.log
+*_out.txt
+*_output.txt
+*_log.txt
+*_stdout.txt
+*_stderr.txt
+*_result*.txt
+build_out.txt
+step*_*.log
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.svn/
+.atom/
+.build/
+.buildlog/
+migrate_working_dir/

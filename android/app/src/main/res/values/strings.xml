@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ETF量化交易</string>
+    <string name="widget_description">ETF 持仓市值、盈亏与更新时间一览</string>
+</resources>
